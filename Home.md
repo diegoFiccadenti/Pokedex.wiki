@@ -8,4 +8,4 @@ Semplice progetto console che simula il funzionamento di un pokédex
 
 [Funzionalità](Funzionalità)
 
-[Sviluppi futuri](Sviluppi Futuri)
+[Sviluppi Futuri](SviluppiFuturi)
